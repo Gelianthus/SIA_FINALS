@@ -1,0 +1,7 @@
+
+bibid,title,author,isbn,topic,publisher,pubyear,copies
+1001,Introduction to Computing,Peter Norton,9780134057810,Computer Science,Pearson,2018,5
+1002,Database Systems,Thomas Connolly,9780132943260,Database,Pearson,2014,3
+1003,Web Development Basics,Terry Felke-Morris,9780134322759,Web Development,Pearson,2019,4
+1004,Computer Networking,Andrew Tanenbaum,9780132126953,Networking,Pearson,2010,2
+1005,Programming Fundamentals,Joyce Farrell,9781337102087,Programming,Cengage,2018,6
